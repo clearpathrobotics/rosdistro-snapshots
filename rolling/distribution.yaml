@@ -192,7 +192,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ament/ament_cmake.git
-      version: 3cde7ffe6a4970b705069c42c0cb53fe391dd5d1
+      version: 92f83f57e350b3d67123da049402bb348fa560be
     status: developed
   ament_cmake_catch2:
     doc:
@@ -760,7 +760,7 @@ repositories:
     source:
       type: git
       url: https://github.com/autowarefoundation/autoware_lanelet2_extension.git
-      version: dcd6fbfefaea51a3902928b4ec7ee9245d0e09bd
+      version: c7fc7b0a3e71975803e4556f07032956fe5a5728
     status: developed
   autoware_msgs:
     release:
@@ -1060,7 +1060,7 @@ repositories:
     source:
       type: git
       url: https://github.com/knmcguire/canary.git
-      version: 4d6a3750082d7a5c4575e31bfdd1ab84889495c7
+      version: 1d82afa5da05bf34bd226478a5b17900162ceb68
     status: developed
   canboat_vendor:
     source:
@@ -1250,7 +1250,7 @@ repositories:
       test_commits: false
       type: git
       url: https://github.com/coal-library/coal.git
-      version: f27e220a03d41412bcfe28906844e7c3cf32712e
+      version: a0c4b8c85e29129e8152cb217975c258e40d5604
     status: developed
   cob_common:
     doc:
@@ -1478,7 +1478,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ctu-vras/ros-utils.git
-      version: fb892dc3fad61fc486c31ca92be86e4f8770cad1
+      version: 5a8eed50fb269148a7df81672ffa6f1c3ce7757c
     status: developed
   crazyswarm2:
     doc:
@@ -1630,7 +1630,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/demos.git
-      version: 9e754afb9eff132d60b2d80202773d101ed54e9f
+      version: 2e64e74128e655dff47dc30453f0038cc2567233
     status: developed
   depthimage_to_laserscan:
     doc:
@@ -2590,14 +2590,16 @@ repositories:
       packages:
       - generate_parameter_library
       - generate_parameter_library_py
+      - generate_parameter_library_runtime_cpp
+      - generate_parameter_library_runtime_py
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/generate_parameter_library-release.git
-      version: 1.4.0-1
+      version: 1.5.0-2
     source:
       type: git
       url: https://github.com/ros-tooling/generate_parameter_library.git
-      version: da7e10094838f742b580296db2f5f74eb013c7b4
+      version: ec4a53e0cf929e5f28e9652f92351db78cfe776d
     status: developed
   geographic_info:
     doc:
@@ -2663,7 +2665,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/geometry2.git
-      version: aaeac8181b168429e1cc03e25c7bb68a50a58349
+      version: 8899fb6c8c9173f3c5b8d59cf16e76841dba590a
     status: maintained
   geometry_tutorials:
     doc:
@@ -2725,15 +2727,16 @@ repositories:
       - gps_tools
       - gps_umd
       - gpsd_client
+      - rqt_gnss_skyview
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/gps_umd-release.git
-      version: 3.1.1-1
+      version: 4.1.0-1
     source:
       test_pull_requests: true
       type: git
       url: https://github.com/swri-robotics/gps_umd.git
-      version: d2658eb2bc61df61812c82aefbeebbe2452f96bd
+      version: 6cc6c7e07ac8cd6bf5dcb5112acd1b52fd3770e9
     status: developed
   graph_monitor:
     doc:
@@ -3804,7 +3807,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/jsk_common-release.git
-      version: 3.0.5-1
+      version: 3.0.6-1
   jsk_common_msgs:
     doc:
       type: git
@@ -3821,7 +3824,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/jsk_common_msgs-release.git
-      version: 5.0.2-1
+      version: 5.0.3-1
     source:
       test_commits: false
       type: git
@@ -4066,7 +4069,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/launch.git
-      version: 879edbd825d0095400134b82390b0f28b5d76f62
+      version: 56681d554407bd722b0988c94cd8d5cf5c70789f
     status: developed
   launch_frontend_py:
     doc:
@@ -4131,7 +4134,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/launch_ros.git
-      version: 808a7d7763e1715a363d36d4e0d5df59e895990a
+      version: 8ccb936f43b9fbb81d33ba00f1c995e5f39d0876
     status: maintained
   ld08_driver:
     release:
@@ -4281,7 +4284,7 @@ repositories:
     source:
       type: git
       url: https://gitlab.freedesktop.org/camera/libcamera.git
-      version: 3c8337a0e6d358e6cb21eb6fc22099c93c056208
+      version: 5a718192e8ad71d1539f0ddb1a9b01def53bf7af
     status: maintained
   libg2o:
     release:
@@ -4473,7 +4476,7 @@ repositories:
     source:
       type: git
       url: https://github.com/swri-robotics/mapviz.git
-      version: 64c6a27659707704728b34d72d2f7eed2c1b7afb
+      version: 966c983d01cf7a3e197ad523b81004924a33a7e3
     status: developed
   marine_msgs:
     doc:
@@ -4782,7 +4785,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola.git
-      version: 52da1211c939b186bdbfe577aa3fef03ab723866
+      version: d4d32d565bb9104fcf2e99517e5690220059408c
     status: developed
   mola_academic_datasets:
     doc:
@@ -4876,11 +4879,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_input_rosbag1-release.git
-      version: 0.6.1-1
+      version: 0.7.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_input_rosbag1.git
-      version: 4cb7fa8cc8a742b87c092bf019ee182ba5724205
+      version: f86d4a0bdc70e7b2f1e7e2632f2b86fe5434f9dc
     status: developed
   mola_lidar_odometry:
     doc:
@@ -4895,7 +4898,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola_lidar_odometry.git
-      version: 940739e49ef49cf1bbd1cad65568634ba098610f
+      version: 2fbf23e9a957dfffa3ccf48e14f88e9cc5592f15
     status: developed
   mola_mapper:
     doc:
@@ -4946,7 +4949,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola_state_estimation.git
-      version: 2ef0c392ab6cb8e669d39a931ab04ae1f0333017
+      version: 1180ff4ae00d4c9a5ee3824ee18aaf4046cb1919
     status: developed
   mola_test_datasets:
     doc:
@@ -5142,7 +5145,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mp2p_icp.git
-      version: 95e5e12388707ef5e149158379cfaa266032debe
+      version: 71515503b76afb99ca4e03504f1b0937e85e6f0b
     status: developed
   mp_units_vendor:
     doc:
@@ -5896,7 +5899,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ompl/ompl.git
-      version: da4e0583423de6836f08707d3087458f301c5c29
+      version: 5506ebc0deefaa637d595cd52f1e8058e3129c9b
     status: developed
   onnxruntime_vendor:
     doc:
@@ -6225,7 +6228,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros-perception/perception_pcl.git
-      version: 35699b9f4205fe61b7d4391e49639f7ce8498fc8
+      version: cb084b00ee0211a94d576011cf63f161c703b9d4
     status: maintained
   performance_test:
     doc:
@@ -6377,7 +6380,7 @@ repositories:
       test_commits: false
       type: git
       url: https://github.com/stack-of-tasks/pinocchio.git
-      version: e9a23704f5d98580608ef05e1f91b16634782e76
+      version: b93820db78e01a1264df5efd5d7cbb0fd7630f19
     status: developed
   play_motion2:
     doc:
@@ -6614,7 +6617,7 @@ repositories:
       test_commits: false
       type: git
       url: https://github.com/Simple-Robotics/proxsuite.git
-      version: e2b500d5e0087f2320fc66fd25c2aaacbccd9248
+      version: 67ae3ae0813659ac1db5949859b515a59410367e
     status: developed
   px4_msgs:
     doc:
@@ -7074,7 +7077,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/rcl.git
-      version: 4b67b2184d2475dad655fcde5faacd8f05cea9f1
+      version: 36a1ad07f38773e817442e80aa9d46591ceb2b0a
     status: maintained
   rcl_interfaces:
     doc:
@@ -7774,7 +7777,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros2/rmw_connextdds.git
-      version: 7c674561b8351a1c9bc1c6475911c73beeb3b363
+      version: 061477dd34b29c9fbba7d1e200d4aeed25d88aab
     status: developed
   rmw_cyclonedds:
     doc:
@@ -7904,7 +7907,7 @@ repositories:
     source:
       type: git
       url: https://github.com/IntellectusCorp/rmw_int2dds.git
-      version: f9268f2052fbca74e08ab691044da7e49bcda67e
+      version: c7da260dadd6e15ab60f99da4d9975834522c5a2
     status: developed
   rmw_swiftdds:
     doc:
@@ -8190,7 +8193,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-controls/ros2_control.git
-      version: e1960730cd54318416a879d257466d7d3c488d6f
+      version: a63bba8875eda71831a54024a582b8ddad220fe2
     status: developed
   ros2_control_cmake:
     doc:
@@ -8246,7 +8249,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_controllers-release.git
-      version: 6.11.0-1
+      version: 6.11.1-1
     source:
       type: git
       url: https://github.com/ros-controls/ros2_controllers.git
@@ -8467,7 +8470,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/ros2cli.git
-      version: 0154d0e7985d93cd15f185b094fe6edcd5c11395
+      version: d797b506090f1d487d8d6a9636f67c0695c60549
     status: maintained
   ros2cli_common_extensions:
     doc:
@@ -8672,7 +8675,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros/ros_tutorials.git
-      version: 1e06670ad0e602265155c92013a3076154a4b203
+      version: 1fc84eb93357b71aba1e02414a1be51044a0b705
     status: maintained
   ros_workspace:
     release:
@@ -8722,7 +8725,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/rosbag2.git
-      version: 1110453263db5ed6e9013f481f891121c1fb5bce
+      version: 2fecd4443fe4146703c359e3dc02bf94a6d69507
     status: developed
   rosbag2_bag_v2:
     source:
@@ -8984,7 +8987,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/rosidl_python.git
-      version: e883f5714bfce7af2b77c7d4982cb6ddd11d6a34
+      version: 3071eef81f10913e4114256243864f132edae4d9
     status: maintained
   rosidl_runtime_py:
     doc:
@@ -10399,7 +10402,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/system_tests.git
-      version: 9c98ccaa8769802dce93765c2ac9c7a38f1a94cf
+      version: 3138df03f24797e01c1759c4c111124f6a8426a4
     status: developed
   system_webview:
     doc:
@@ -10678,7 +10681,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros-tooling/topic_tools.git
-      version: 9eeaa846a5b29ae598bcbcd4ebfcd49065ad039b
+      version: 17089fbc06989aba8e736ea078ec6836b5b1b7de
     status: developed
   toppra:
     doc:
@@ -11158,7 +11161,7 @@ repositories:
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_Client_Library.git
-      version: b9e40dc34a3de1e6f348c0546d8e958f1ae30e80
+      version: 91cae29677256ce2ab1b42f64901e6d33aa5a345
     status: developed
   ur_description:
     doc:
@@ -11210,7 +11213,7 @@ repositories:
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver.git
-      version: 7907f9aa22688ec61ae0a1b4108a777155daf5cb
+      version: 4525aebd91421b316ca13bd05ccbce5787d92e6b
     status: developed
   ur_simulation_gz:
     doc:
@@ -11225,7 +11228,7 @@ repositories:
     source:
       type: git
       url: https://github.com/UniversalRobots/Universal_Robots_ROS2_GZ_Simulation.git
-      version: 3594fd1028709a0917408e54d4681dcb0e07bfe6
+      version: 9e8b12d5c8c1343b5bc321063f7a18e3b119959b
     status: developed
   urdf:
     doc:
@@ -11529,7 +11532,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros-perception/vision_opencv.git
-      version: 8fb8cb9457b12a890885e0ac924fb2e54f3a8e03
+      version: 97dc5f601ca85b552aee94aa430ed399172c8bbe
     status: maintained
   visp:
     doc:
@@ -11544,7 +11547,7 @@ repositories:
     source:
       type: git
       url: https://github.com/lagadic/visp.git
-      version: ae294bab9be138122c2ad8afad54577767113820
+      version: 7fa4d8679cd10f505a1887d4b23072e5c3c006dc
     status: maintained
   vitis_common:
     doc:
@@ -11680,7 +11683,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/xacro-release.git
-      version: 2.1.1-2
+      version: 2.1.2-1
     source:
       type: git
       url: https://github.com/ros/xacro.git
