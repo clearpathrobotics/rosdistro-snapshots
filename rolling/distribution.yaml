@@ -1060,7 +1060,7 @@ repositories:
     source:
       type: git
       url: https://github.com/knmcguire/canary.git
-      version: 1f62cd9f153029f3d35326a828a1ea0675565218
+      version: 4d443af328552230a4661b0604970030cfaf56cc
     status: developed
   canboat_vendor:
     source:
@@ -1517,7 +1517,7 @@ repositories:
       test_commits: false
       type: git
       url: https://github.com/loco-3d/crocoddyl.git
-      version: 4d12efc344344d2bcfc8a9ffdd67df4b1afea70d
+      version: b75dcfc502ff3d911e84f574f7659ac503590e3c
     status: maintained
   crx_kinematics:
     doc:
@@ -2596,7 +2596,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-tooling/generate_parameter_library.git
-      version: ec4a53e0cf929e5f28e9652f92351db78cfe776d
+      version: b07acd1011e6d8ef4e8672e4db47f3358106cec1
     status: developed
   geographic_info:
     doc:
@@ -2662,7 +2662,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/geometry2.git
-      version: 7ddf93da6f538664cd71b756c0995eeac24facac
+      version: 4c0383c2570293c7a0ad5fd1659f53f7a2dba15d
     status: maintained
   geometry_tutorials:
     doc:
@@ -2871,7 +2871,7 @@ repositories:
     source:
       type: git
       url: https://github.com/borglab/gtsam.git
-      version: 97fc5a845542ffb7438f7f8e67e857d342932e0d
+      version: 7cf74bd013b57d3f45db638b89ef4e6ff9c7be6c
     status: developed
   gtsam2mrpt_serial:
     doc:
@@ -3254,7 +3254,7 @@ repositories:
       test_commits: false
       type: git
       url: https://github.com/humanoid-path-planner/hpp-affordance.git
-      version: 82219e12f396b5f37d47ecf99b9390856b9fcd29
+      version: effac8dea8c27959122dcf2fbc61f45bbf4dfa4f
     status: maintained
   hpp_baxter:
     source:
@@ -4469,7 +4469,7 @@ repositories:
     source:
       type: git
       url: https://github.com/swri-robotics/mapviz.git
-      version: 966c983d01cf7a3e197ad523b81004924a33a7e3
+      version: 557751cf603c6f653f6198024bf20fa05d05131a
     status: developed
   marine_msgs:
     doc:
@@ -4566,7 +4566,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mavlink-gbp-release.git
-      version: 2026.11.11-1
+      version: 2026.12.12-1
     source:
       type: git
       url: https://github.com/mavlink/mavlink-gbp-release.git
@@ -4584,14 +4584,16 @@ repositories:
       - mavros_examples
       - mavros_extras
       - mavros_msgs
+      - mavros_px4_events
+      - test_mavros
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mavros-release.git
-      version: 2.17.0-1
+      version: 2.18.0-1
     source:
       type: git
       url: https://github.com/mavlink/mavros.git
-      version: 84f90eacb5d2c47f98933254e361d58d5e4ff12b
+      version: f9b857b484c71f6e3483de70d81f1c6e76c486ef
     status: developed
   menge_vendor:
     doc:
@@ -4778,7 +4780,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola.git
-      version: 8b0ef6c81455eb29c34589437efc7192297db73a
+      version: fec8b3cc09c0c8f9fbb8baab1fbfe9a20ab8a615
     status: developed
   mola_academic_datasets:
     doc:
@@ -4891,7 +4893,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola_lidar_odometry.git
-      version: f9f6ded534e331a06e275cda889e882577ac0a60
+      version: ae7405ac8e6c7459e8f37ad84c7f58d4104e5a1e
     status: developed
   mola_mapper:
     doc:
@@ -4906,7 +4908,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola_mapper.git
-      version: a23ce4aebfb57dbbe03b573ec0b1f9bd34f240fc
+      version: 4bdc29a5e3f11fa69fc9eac444dba12bd93f3536
     status: developed
   mola_sm_loop_closure:
     doc:
@@ -4967,7 +4969,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola_vision.git
-      version: 2251292d3eb8b4fbf2968941df6b8196dfa5ecfc
+      version: eea6f790f8fee264ae90106dbed30053e059b1a8
     status: developed
   motion_capture_tracking:
     doc:
@@ -5044,7 +5046,7 @@ repositories:
       test_pull_requests: false
       type: git
       url: https://github.com/ros-planning/moveit2.git
-      version: 7c7fcaefcfd29f898f4b2b7238275bc284006c9e
+      version: c85a9ba47510ce3dd0038e0abc260805be6decc4
     status: developed
   moveit_msgs:
     doc:
@@ -5119,7 +5121,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-planning/moveit_visual_tools.git
-      version: e5681a71c63c8a5610da7ca7964ce2fab751ea6e
+      version: e3d815442f476238b6b94571c683ec0a7821e075
     status: maintained
   mp2p_icp:
     doc:
@@ -5265,7 +5267,7 @@ repositories:
     source:
       type: git
       url: https://github.com/mrpt-ros-pkg/mrpt_navigation.git
-      version: 1fcfc35e19b6f5e9f16055c8b64d008bdc954dce
+      version: fbf2736e6b23535c2e046c4e9a3a8e8a56ec7b7e
     status: developed
   mrpt_path_planning:
     doc:
@@ -5357,7 +5359,7 @@ repositories:
     source:
       type: git
       url: https://github.com/mrpt-ros-pkg/mrpt_sensors.git
-      version: dcfa8dca5b72c614dcfeb3e6783bffdf4bdb0119
+      version: bdb825c4bd673996caf569750e21a81307a655e8
     status: developed
   mrt_cmake_modules:
     doc:
@@ -5433,7 +5435,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/MRPT/mvsim.git
-      version: b01243f2637018e03f5cea3aa3e1928179d50f03
+      version: afb535f1390956d62f7ee06b0494eee18e51b32a
     status: developed
   nanoeigenpy:
     doc:
@@ -5891,7 +5893,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ompl/ompl.git
-      version: f54a116d5b1b0090ee514bbf26cef01979e61ae3
+      version: 9bf017da5118f570c5ae8260b61667d403d33021
     status: developed
   onnxruntime_vendor:
     doc:
@@ -7067,7 +7069,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/rcl.git
-      version: 35df16672b5c529bf75fc2fd243c995f987e1547
+      version: 11dbc2957d39edd7955de8cee68d7b4b7d58faeb
     status: maintained
   rcl_interfaces:
     doc:
@@ -7923,11 +7925,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_unix_socket_cpp-release.git
-      version: 0.6.0-1
+      version: 0.7.0-1
     source:
       type: git
       url: https://github.com/benaliabderrahmane/rmw_unix_socket_cpp.git
-      version: 4d92fe25790d8cc4e84b4cbaca2aea6e9ac2d30b
+      version: 2a3f9944d90d9ada554e38f548f63e17d34c2998
     status: developed
   rmw_zenoh:
     doc:
@@ -7972,7 +7974,7 @@ repositories:
     source:
       type: git
       url: https://github.com/open-planning/roboplan.git
-      version: 73f1510e8aa5b7b7c38cf5b30802a76d01c58ad5
+      version: 3937c33975228d12cece0bdd0c27ea093c2c82ed
     status: developed
   roboplan_ros:
     doc:
@@ -8021,7 +8023,7 @@ repositories:
     source:
       type: git
       url: https://github.com/mikeferguson/robot_calibration.git
-      version: 293535ba540174b4b0c2915a6214f7569c4b7a17
+      version: 87d05ef38adeaee1332b06a974693aead8aa4b36
     status: developed
   robot_localization:
     doc:
@@ -8039,6 +8041,16 @@ repositories:
       url: https://github.com/cra-ros-pkg/robot_localization.git
       version: b1e373177cc8190f2a424243a73a1023c882140f
     status: maintained
+  robot_monitor:
+    doc:
+      type: git
+      url: https://github.com/PhysicalFleet/robot_monitor.git
+      version: main
+    source:
+      type: git
+      url: https://github.com/PhysicalFleet/robot_monitor.git
+      version: 3bad568436525c0290560e1b351d4752a029df80
+    status: developed
   robot_state_publisher:
     doc:
       type: git
@@ -8060,6 +8072,20 @@ repositories:
       type: git
       url: https://github.com/robotiq/robotiq-ros.git
       version: main
+    release:
+      packages:
+      - robotiq_controllers
+      - robotiq_description
+      - robotiq_driver
+      - robotiq_grippers_sdk_vendor
+      - robotiq_msgs
+      - robotiq_tactile_sdk_vendor
+      - robotiq_test_support
+      - robotiq_tsf
+      tags:
+        release: release/rolling/{package}/{version}
+      url: https://github.com/ros2-gbp/robotiq-ros-release.git
+      version: 1.4.1-1
     source:
       type: git
       url: https://github.com/robotiq/robotiq-ros.git
@@ -8327,14 +8353,6 @@ repositories:
       type: git
       url: https://github.com/PickNikRobotics/ros2_robotiq_gripper.git
       version: main
-    release:
-      packages:
-      - robotiq_controllers
-      - robotiq_description
-      tags:
-        release: release/rolling/{package}/{version}
-      url: https://github.com/ros2-gbp/ros2_robotiq_gripper-release.git
-      version: 0.0.1-3
     source:
       type: git
       url: https://github.com/PickNikRobotics/ros2_robotiq_gripper.git
@@ -8496,6 +8514,12 @@ repositories:
       url: https://github.com/osrf/ros2launch_security.git
       version: 6a23493f258ebfe2626f410b6091979e3997c491
     status: maintained
+  ros2serial:
+    source:
+      type: git
+      url: https://github.com/apojomovsky/ros2serial.git
+      version: 8ed5b02f19cfdf7fef10be9a963252631a384f61
+    status: developed
   ros_babel_fish:
     doc:
       type: git
@@ -8853,7 +8877,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/rosidl_buffer_backends.git
-      version: caedd2ff66e908fd9843a8bc53acc54840191f90
+      version: 0142d6fe8f6898b0286199de930cc33bae5cbc52
     status: developed
   rosidl_buffer_backends_tutorials:
     doc:
@@ -10631,7 +10655,7 @@ repositories:
     source:
       type: git
       url: https://github.com/TobasFlightControl/tobas.git
-      version: 934ec762da7d079e7b36ea8e84b97a10e76332d9
+      version: ea2394720df90dafbd564e18bc035f72fbd9f348
     status: developed
   topic_based_hardware_interfaces:
     doc:
@@ -11551,6 +11575,16 @@ repositories:
       type: git
       url: https://github.com/ros-acceleration/vitis_common.git
       version: 661d5ed8cdd7b171e6d8fc18dde2a82a6336b0f7
+    status: developed
+  vizmini2:
+    doc:
+      type: git
+      url: https://github.com/VizMini2/VizMini2.git
+      version: main
+    source:
+      type: git
+      url: https://github.com/VizMini2/VizMini2.git
+      version: 39ebb2601d36960432223e93946a8b889fb6733c
     status: developed
   vrpn:
     doc:
