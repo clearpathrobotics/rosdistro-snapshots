@@ -629,7 +629,7 @@ repositories:
     source:
       type: git
       url: https://github.com/AutoAPMS/auto-apms.git
-      version: 1c9655c063b654cd84031fa7d7a30890509322f5
+      version: 210f05057804682ced86a68e9271b22706f1ffa6
     status: developed
   automatika_embodied_agents:
     doc:
@@ -917,7 +917,7 @@ repositories:
     source:
       type: git
       url: https://github.com/BehaviorTree/BehaviorTree.CPP.git
-      version: 365b2e499d34ba1220588188a7aa045158909b0f
+      version: 1cdc824e832d9499d34d46442c9207c026ac23e3
     status: developed
   better_launch:
     doc:
@@ -1060,7 +1060,7 @@ repositories:
     source:
       type: git
       url: https://github.com/knmcguire/canary.git
-      version: 4d443af328552230a4661b0604970030cfaf56cc
+      version: 2ca1e6f6e9bae188b627eb9dd293d838eff218d8
     status: developed
   canboat_vendor:
     source:
@@ -1554,11 +1554,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/cyclonedds-release.git
-      version: 11.0.1-3
+      version: 11.1.0-1
     source:
       type: git
       url: https://github.com/eclipse-cyclonedds/cyclonedds.git
-      version: c6fbafb7d45fb3c32f65b8f1f858df1c980dfaaf
+      version: 8e82643a0e6f83905b7ef7b16c587add6c1b32bf
     status: maintained
   data_tamer_tools:
     doc:
@@ -2662,7 +2662,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/geometry2.git
-      version: 4c0383c2570293c7a0ad5fd1659f53f7a2dba15d
+      version: 3772df7febc5e32cbd629fb24b3648a2a1d920db
     status: maintained
   geometry_tutorials:
     doc:
@@ -2733,7 +2733,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/swri-robotics/gps_umd.git
-      version: 3d1c1a87f37c3077dd88fb86f596b320e302ee2d
+      version: c0ca5110994b43cd0a2ea54bf5f02fb071845586
     status: developed
   graph_monitor:
     doc:
@@ -2871,7 +2871,7 @@ repositories:
     source:
       type: git
       url: https://github.com/borglab/gtsam.git
-      version: 7cf74bd013b57d3f45db638b89ef4e6ff9c7be6c
+      version: e4d2d29c9e50056e7e385be24c73b4f45c5165d4
     status: developed
   gtsam2mrpt_serial:
     doc:
@@ -4469,7 +4469,7 @@ repositories:
     source:
       type: git
       url: https://github.com/swri-robotics/mapviz.git
-      version: 557751cf603c6f653f6198024bf20fa05d05131a
+      version: a48098d8c1d853a24df98b20fdcc8dc354d35c63
     status: developed
   marine_msgs:
     doc:
@@ -4944,7 +4944,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola_state_estimation.git
-      version: cdadf2705acccdc46122e6f3f20f541a9dcb87f3
+      version: 30fec1c524dbd0b33a5ed6ba03e1127dc2af18f1
     status: developed
   mola_test_datasets:
     doc:
@@ -5046,7 +5046,7 @@ repositories:
       test_pull_requests: false
       type: git
       url: https://github.com/ros-planning/moveit2.git
-      version: c85a9ba47510ce3dd0038e0abc260805be6decc4
+      version: 10448d435b19a59d2346a0f5fed0efb9e7ac6dee
     status: developed
   moveit_msgs:
     doc:
@@ -5140,7 +5140,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mp2p_icp.git
-      version: 3debb6c186d2b80248af6d85f00aab4476e4503a
+      version: a6f475b0ecdf861660ab299cc84f88a5093915a9
     status: developed
   mp_units_vendor:
     doc:
@@ -8023,7 +8023,7 @@ repositories:
     source:
       type: git
       url: https://github.com/mikeferguson/robot_calibration.git
-      version: 87d05ef38adeaee1332b06a974693aead8aa4b36
+      version: ba0601ca20b8386e25e2e0e5a59f4d635b9397bb
     status: developed
   robot_localization:
     doc:
@@ -8208,7 +8208,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-controls/ros2_control.git
-      version: 28f925c771f4b5acd03c19f089f749fd1d5bec6d
+      version: 4d7f1edef9b318e37dddc934daac5cee920fea19
     status: developed
   ros2_control_cmake:
     doc:
@@ -8518,7 +8518,7 @@ repositories:
     source:
       type: git
       url: https://github.com/apojomovsky/ros2serial.git
-      version: 8ed5b02f19cfdf7fef10be9a963252631a384f61
+      version: 39a4f3437b4b7522a5c7b7921daec79517b59876
     status: developed
   ros_babel_fish:
     doc:
@@ -9818,7 +9818,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros2/rviz.git
-      version: 3e5e81ef856d3495d8dd01cd3ead9e80f38fc455
+      version: 5182e37e10e2f0e9afd4207af9be1b701b7f0b84
     status: maintained
   rviz_2d_overlay_plugins:
     doc:
@@ -9948,7 +9948,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/septentrio-gnss/septentrio_gnss_driver.git
-      version: 459dd41ed54ffaa72c2f0c6b5af16059ed809005
+      version: 64f17f675e6b2fb3b76495d6efb4184e354ee67c
     status: maintained
   service_load_balancing:
     doc:
@@ -10105,7 +10105,7 @@ repositories:
     source:
       type: git
       url: https://github.com/mikeferguson/simple_grasping.git
-      version: eda96e2d32e636526b73edd4077595674a43cde9
+      version: 67b8221e5d7ba6538b5f9c642793dfff2b4f7c61
     status: developed
   simple_launch:
     doc:
@@ -10655,7 +10655,7 @@ repositories:
     source:
       type: git
       url: https://github.com/TobasFlightControl/tobas.git
-      version: ea2394720df90dafbd564e18bc035f72fbd9f348
+      version: 30d965b3fd1a656f7ee92aa4bcc43e8b683ee989
     status: developed
   topic_based_hardware_interfaces:
     doc:
@@ -11558,7 +11558,7 @@ repositories:
     source:
       type: git
       url: https://github.com/lagadic/visp.git
-      version: e429881236c17cb1623df13d6bb78861c4298576
+      version: f82291cc2d74f907389c233fc4f93d635cde84e1
     status: maintained
   vitis_common:
     doc:
@@ -11746,7 +11746,7 @@ repositories:
     source:
       type: git
       url: https://github.com/uleroboticsgroup/yasmin.git
-      version: 84581fcfe23b6b5f4a1cf64fd0073ffc5ed8bc7d
+      version: 669f7ea0a1c1902055e532282dda7f34501b7428
     status: developed
   zbar_ros:
     doc:
