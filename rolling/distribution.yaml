@@ -312,7 +312,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ament/ament_lint.git
-      version: 6fb263d9b9d720ecb1f808611733f58acde384f9
+      version: b8b078b36cab3da8a3933d260a2fd8d642547083
     status: developed
   ament_package:
     doc:
@@ -455,7 +455,7 @@ repositories:
     source:
       type: git
       url: https://github.com/christianrauch/apriltag_ros.git
-      version: d668bb5031b746738f8540d023fcb6b694a75c39
+      version: 3bedc44db8ca8e188e9c333ae93c5e21e9b68335
     status: developed
   ardrone_ros:
     doc:
@@ -1060,7 +1060,7 @@ repositories:
     source:
       type: git
       url: https://github.com/knmcguire/canary.git
-      version: fe7917d2683086f4cfb9314539464193269aee43
+      version: 750246e4947a68ec7adaf6b62257801fec17c264
     status: developed
   canboat_vendor:
     source:
@@ -1234,7 +1234,7 @@ repositories:
     source:
       type: git
       url: https://github.com/facontidavide/cloudini.git
-      version: 1e655cdc333ae2e4dc01f1f58f0c349e27a09e58
+      version: e804800a536a9462f74dbe347c9bde7f07e76a96
     status: developed
   coal:
     doc:
@@ -1409,7 +1409,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-controls/control_msgs.git
-      version: 1f0ba7ca5b924e6fea02da0885ab0163f387a623
+      version: 20affa6f9cddbda74fc3e0b9e42384ef51d57dd2
     status: maintained
   control_toolbox:
     doc:
@@ -1424,7 +1424,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-controls/control_toolbox.git
-      version: f17ae9015a98d0d491f73697bda7081a1c28a06d
+      version: fbe0d46c17af9318763589b90742d9a7a1524b50
     status: maintained
   cpp_polyfills:
     doc:
@@ -1668,7 +1668,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros/diagnostics.git
-      version: 0068fa8ee5d445bcb01d0e165c26def49f3e178e
+      version: ebca958724b9b21af5bff5c7f9b692f101456284
     status: maintained
   dispatcher:
     doc:
@@ -1957,7 +1957,7 @@ repositories:
       test_commits: false
       type: git
       url: https://github.com/stack-of-tasks/eigenpy.git
-      version: 4da4b5fdbe639e7c2253cd355d15c9a9d791f290
+      version: da5efc99a1a66b29eb589000809f03bf245168cc
     status: maintained
   eiquadprog:
     doc:
@@ -2190,7 +2190,7 @@ repositories:
       test_pull_requests: false
       type: git
       url: https://github.com/eProsima/Fast-DDS.git
-      version: 631903ce0da542f9f45e7127abf3cccbc49fd8a8
+      version: 313a7fd87b40bc8045f290b2ba0b3e01bcfa56da
     status: maintained
   feetech_ros2_driver:
     release:
@@ -2873,7 +2873,7 @@ repositories:
     source:
       type: git
       url: https://github.com/borglab/gtsam.git
-      version: cc95023dd0129da5b7f8c9dff4e66e0255bda6b3
+      version: 19d05ca33ff3d733161cf97608ec5506ab82e0dc
     status: developed
   gtsam2mrpt_serial:
     doc:
@@ -3082,7 +3082,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-controls/gz_ros2_control.git
-      version: 4f32520860d776b3f75b57a068c813957863e3d4
+      version: c83554daac793493340b166093a860459c20f826
     status: maintained
   gz_sensors_vendor:
     doc:
@@ -3470,7 +3470,7 @@ repositories:
     source:
       type: git
       url: https://github.com/AI4ROS/huggingface-hub-cpp.git
-      version: 36162db49f0e1a774fb9c941b381403e26261293
+      version: fabfc61f1706dc2d374e0a4031d20ef82cd5c26d
     status: developed
   human_description:
     doc:
@@ -3908,7 +3908,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-controls/kinematics_interface.git
-      version: 0f80d562a150b2ed065c228d8b7ccdbd6029ada0
+      version: 5f249a3077d33f7a3dbf93d6668499d1fc3ca037
     status: developed
   kobuki_core:
     doc:
@@ -4215,7 +4215,7 @@ repositories:
     source:
       type: git
       url: https://github.com/LeoRover/leo_robot-ros2.git
-      version: dffc987ac6e0a4305858ece38c4e35d458530c04
+      version: 8df36a42a1082513f431af2d91e7a58457c20505
     status: maintained
   leo_simulator:
     doc:
@@ -4237,6 +4237,16 @@ repositories:
       url: https://github.com/LeoRover/leo_simulator-ros2.git
       version: a8a134a339af32bc96d422b218809bb3a39832f4
     status: maintained
+  leptrino_force_torque:
+    doc:
+      type: git
+      url: https://github.com/hiveground-ros-package/leptrino_force_torque.git
+      version: master
+    source:
+      type: git
+      url: https://github.com/hiveground-ros-package/leptrino_force_torque.git
+      version: 29b2106b73ed005f33855a070556929d58f8ca0b
+    status: maintained
   lgsvl_msgs:
     release:
       tags:
@@ -4256,7 +4266,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/libcaer_driver-release.git
-      version: 1.5.7-1
+      version: 1.5.8-1
     source:
       type: git
       url: https://github.com/ros-event-camera/libcaer_driver.git
@@ -4461,7 +4471,7 @@ repositories:
     source:
       type: git
       url: https://github.com/Neargye/magic_enum.git
-      version: 767de7af8801432fc467dd7c760355d32fd3d35f
+      version: 5014da5042c872e09eeaf035934cbf784081b650
     status: maintained
   mapviz:
     doc:
@@ -4482,7 +4492,7 @@ repositories:
     source:
       type: git
       url: https://github.com/swri-robotics/mapviz.git
-      version: 4fd47d1b8a60f7fae03772633652e46291529a13
+      version: e0c560d5c08d536a9f27179215ba434a35f78041
     status: developed
   marine_msgs:
     doc:
@@ -4537,12 +4547,12 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/marti_common-release.git
-      version: 3.12.0-1
+      version: 4.0.0-1
     source:
       test_pull_requests: true
       type: git
       url: https://github.com/swri-robotics/marti_common.git
-      version: 22081bed486242313dbbb0447167b0f9e4bdfebb
+      version: acef8e3659e3d681982620999807ac8dfc29d5af
     status: developed
   marti_messages:
     doc:
@@ -4606,7 +4616,7 @@ repositories:
     source:
       type: git
       url: https://github.com/mavlink/mavros.git
-      version: 57398b5420b94bc2329139eae35baece4f9f41d5
+      version: 98ac96f25368f527eb928b84ef5d6271cc734ac6
     status: developed
   menge_vendor:
     doc:
@@ -4789,11 +4799,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola-release.git
-      version: 3.8.0-1
+      version: 3.9.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola.git
-      version: 024815e02be2caa5d03dc52112de0194026b12e8
+      version: b8be11cf266ab01a020a342eacac693699bdba3a
     status: developed
   mola_academic_datasets:
     doc:
@@ -4812,11 +4822,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_academic_datasets-release.git
-      version: 3.1.1-1
+      version: 3.2.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_academic_datasets.git
-      version: 195a758492fd5c59ca3e4843d7bbb1c4c6e64285
+      version: 77b2de559b2e92d551c138e77b8ea3b90ef74d61
     status: developed
   mola_common:
     doc:
@@ -4887,11 +4897,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_input_rosbag1-release.git
-      version: 0.7.0-1
+      version: 0.8.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_input_rosbag1.git
-      version: 6043258d5ce72ca65746a1f6d40c86bc86cf5884
+      version: 559a4f37bead5aa9edb941db9f19542fa207fc76
     status: developed
   mola_lidar_odometry:
     doc:
@@ -4906,7 +4916,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola_lidar_odometry.git
-      version: cbd74455b130f05fb07bd9872c4a63011c90ed9d
+      version: f3b0ef76b53e5b869f27b2cad41998804270f3da
     status: developed
   mola_mapper:
     doc:
@@ -4917,11 +4927,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mola_mapper-release.git
-      version: 0.3.0-1
+      version: 0.4.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mola_mapper.git
-      version: 28154c2fd1fa9dbe20c85c5e9f3bfac8ebce3101
+      version: 2e648a4ba4878bb520a97af981c0400d823fa3e5
     status: developed
   mola_sm_loop_closure:
     doc:
@@ -4936,7 +4946,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola_sm_loop_closure.git
-      version: ce1582e87d40c032f6c59c2f6ba7968e753f739b
+      version: d295ad2a135d84a72ddf5f20c09a90e1f8377d74
     status: developed
   mola_state_estimation:
     doc:
@@ -4957,7 +4967,7 @@ repositories:
     source:
       type: git
       url: https://github.com/MOLAorg/mola_state_estimation.git
-      version: 30d0af35504486b1b082d68d644b5abc10c9f7e6
+      version: 7c5d58c021abf7a40c21517c286e1cd3be3452c8
     status: developed
   mola_test_datasets:
     doc:
@@ -5149,11 +5159,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mp2p_icp-release.git
-      version: 3.4.0-1
+      version: 3.5.0-1
     source:
       type: git
       url: https://github.com/MOLAorg/mp2p_icp.git
-      version: 453f6caa3c94a373ea97d6c1076c1aa2ea7df6d8
+      version: 96c1eb4e6e6127e5da9f2d38cbbdd6fcb455e8b5
     status: developed
   mp_units_vendor:
     doc:
@@ -5235,11 +5245,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt3-release.git
-      version: 3.8.1-1
+      version: 3.9.0-1
     source:
       type: git
       url: https://github.com/MRPT/mrpt.git
-      version: 1931590d9b3f4768f901b89397c39d5aca9e1ddd
+      version: 04a28578e92f7a9d8b1996e22050f6ab555d49a7
     status: developed
   mrpt_msgs:
     doc:
@@ -5344,11 +5354,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mrpt_ros_bridge-release.git
-      version: 4.3.1-1
+      version: 4.4.0-1
     source:
       type: git
       url: https://github.com/MRPT/mrpt_ros_bridge.git
-      version: 0b486ef313fac7a5a5663af77ae7d6b8a3738251
+      version: 563d9dcc2d15ca8c3157aba332ba0ff9dab7b327
     status: developed
   mrpt_sensors:
     doc:
@@ -5443,12 +5453,12 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/mvsim-release.git
-      version: 2.3.3-1
+      version: 2.3.4-1
     source:
       test_pull_requests: true
       type: git
       url: https://github.com/MRPT/mvsim.git
-      version: 336115b74c0f7cd34cd1ed3a769829fac9469b9a
+      version: 7e4b1aefc2f641875983bf0da5facad818f6da28
     status: developed
   nanoeigenpy:
     doc:
@@ -5464,7 +5474,7 @@ repositories:
       test_commits: false
       type: git
       url: https://github.com/Simple-Robotics/nanoeigenpy.git
-      version: f98f99b676a42211166e82916a17b1c47adde6c2
+      version: c6dfddd5705dc4169fd3456adc634a390cbbf897
     status: developed
   nanoflann_vendor:
     doc:
@@ -5723,7 +5733,7 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/novatel_gps_driver-release.git
-      version: 5.1.0-1
+      version: 5.1.1-1
     source:
       type: git
       url: https://github.com/swri-robotics/novatel_gps_driver.git
@@ -5989,11 +5999,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/openni2_camera-release.git
-      version: 2.3.0-2
+      version: 2.4.0-1
     source:
       type: git
       url: https://github.com/ros-drivers/openni2_camera.git
-      version: 05a576116e2a7520ec5d37a8dd84c113572e95ad
+      version: c9d19fcdc7e727583d13237ce147f2432e248f7c
     status: maintained
   opensw:
     doc:
@@ -6386,7 +6396,7 @@ repositories:
       test_commits: false
       type: git
       url: https://github.com/stack-of-tasks/pinocchio.git
-      version: 07dd92ffb5b393aee458d1c630bdfbcf412d6a1f
+      version: 80621ed3260e4c3d86b33bd366139c547a7b9fd1
     status: developed
   play_motion2:
     doc:
@@ -6623,7 +6633,7 @@ repositories:
       test_commits: false
       type: git
       url: https://github.com/Simple-Robotics/proxsuite.git
-      version: ddfa7ee92a417d959177179ef190a0251c86e8e6
+      version: 75455a8f707d987c269f88c2bb392c11e34074b5
     status: developed
   px4_msgs:
     doc:
@@ -7353,7 +7363,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-controls/realtime_tools.git
-      version: 6c543c45269eb2e96754751e76b57bdaeba735d1
+      version: 2dac4a014d501fe96f3e071a880c85159e4a8dc3
     status: maintained
   reductstore_agent:
     doc:
@@ -7906,11 +7916,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/rmw_int2dds-release.git
-      version: 1.0.1-1
+      version: 1.0.2-1
     source:
       type: git
       url: https://github.com/IntellectusCorp/rmw_int2dds.git
-      version: a05b0b1692358a1758079ed3d88180ddea443a43
+      version: 3196a6635f6c2f21f4c36a6f38a1171f284e4f96
     status: developed
   rmw_swiftdds:
     doc:
@@ -8205,6 +8215,7 @@ repositories:
       - controller_interface
       - controller_manager
       - controller_manager_msgs
+      - controller_manager_testing
       - hardware_interface
       - hardware_interface_testing
       - joint_limits
@@ -8216,11 +8227,11 @@ repositories:
       tags:
         release: release/rolling/{package}/{version}
       url: https://github.com/ros2-gbp/ros2_control-release.git
-      version: 6.14.0-1
+      version: 6.15.0-1
     source:
       type: git
       url: https://github.com/ros-controls/ros2_control.git
-      version: 9af02698ea68613fd29a59211c012bd82e1a9f23
+      version: de1587458fb5526200b6f8d713e3703c29bb1e46
     status: developed
   ros2_control_cmake:
     doc:
@@ -8235,7 +8246,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-controls/ros2_control_cmake.git
-      version: bf672aae7a9ae1fee1d3487d73b963055e786c29
+      version: 81865b1ede0065cd5fe62168d68041c17c53b303
     status: developed
   ros2_controllers:
     doc:
@@ -8280,7 +8291,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-controls/ros2_controllers.git
-      version: 92cd17bfa9ee41f3c62b544c6ed83c8acc3c78a0
+      version: 4b284e6b4b17cd56d81a60db5e1173910f8bd068
     status: developed
   ros2_easy_test:
     doc:
@@ -10464,7 +10475,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/micro-ROS/system_modes.git
-      version: 2711c8558d57d669a1a2ef45e0de0afd6a234e45
+      version: 8f8d52cb9ac8b04426529775cd8376323b1a053e
     status: developed
   system_tests:
     source:
@@ -10712,7 +10723,7 @@ repositories:
     source:
       type: git
       url: https://github.com/TobasFlightControl/tobas.git
-      version: a3d8775fd6dc357ffc2f5edd383907dac5d6257e
+      version: 6808613ac01f0f4d4a36a6d836b79a4e37516360
     status: developed
   topic_based_hardware_interfaces:
     doc:
@@ -10731,7 +10742,7 @@ repositories:
     source:
       type: git
       url: https://github.com/ros-controls/topic_based_hardware_interfaces.git
-      version: 7bd896dededed6ec69889a54d8baaf1eb6873180
+      version: 14a8e67b9b7e60e98573a1e0253f02bcbbacf98e
     status: developed
   topic_tools:
     doc:
@@ -11443,7 +11454,7 @@ repositories:
       test_pull_requests: true
       type: git
       url: https://github.com/ros-drivers/urg_node.git
-      version: 936abce8cd1282eb866c20676e0f34fd031386b9
+      version: 46793e0effbe7d413e870d37e9530d36d2abe95a
     status: maintained
   urg_node_msgs:
     doc:
@@ -11621,7 +11632,7 @@ repositories:
     source:
       type: git
       url: https://github.com/lagadic/visp.git
-      version: d4962ffc52a63904cf57a88d066b6188b4117289
+      version: c4212ec6c7b24adad430fe60b23113e3d6763782
     status: maintained
   vitis_common:
     doc:
@@ -11767,7 +11778,7 @@ repositories:
     source:
       type: git
       url: https://github.com/wirestead/wirestead.git
-      version: 7d1999fba970061863fa8674eba6456611e0ba36
+      version: 198a4117cda500b37b23cacc9ba878f5a8a72e1e
     status: developed
   xacro:
     doc:
